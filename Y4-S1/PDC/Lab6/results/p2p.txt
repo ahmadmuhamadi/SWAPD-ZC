@@ -1,0 +1,9 @@
+seed 1, 1000 nodes, average degree 5, item on 10 nodes, 200 starts
+flooding:    found 200/200, avg hops 3.10, avg messages 327.1
+random walk: avg steps 135.4, avg messages 135.4, N/r = 100
+seed 2, 1000 nodes, average degree 5, item on 10 nodes, 200 starts
+flooding:    found 200/200, avg hops 2.94, avg messages 250.5
+random walk: avg steps 110.2, avg messages 110.2, N/r = 100
+seed 3, 1000 nodes, average degree 5, item on 10 nodes, 200 starts
+flooding:    found 200/200, avg hops 2.74, avg messages 198.4
+random walk: avg steps 116.4, avg messages 116.4, N/r = 100

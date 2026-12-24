@@ -1,0 +1,5 @@
+OK
+ali
+OK
+NOT_FOUND
+ERROR unknown command
