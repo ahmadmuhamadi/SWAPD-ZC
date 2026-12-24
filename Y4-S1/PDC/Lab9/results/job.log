@@ -1,0 +1,82 @@
+packageJobJar: [/tmp/hadoop-unjar3018349128633857530/] [] /tmp/streamjob2229806501697618068.jar tmpDir=null
+2026-12-24 13:58:11 INFO  DefaultNoHARMFailoverProxyProvider:64 - Connecting to ResourceManager at resourcemanager/172.18.0.2:8032
+2026-12-24 13:58:11 INFO  DefaultNoHARMFailoverProxyProvider:64 - Connecting to ResourceManager at resourcemanager/172.18.0.2:8032
+2026-12-24 13:58:12 INFO  JobResourceUploader:907 - Disabling Erasure Coding for path: /tmp/hadoop-yarn/staging/hadoop/.staging/job_1798120660674_0001
+2026-12-24 13:58:12 INFO  FileInputFormat:266 - Total input files to process : 1
+2026-12-24 13:58:12 INFO  JobSubmitter:202 - number of splits:2
+2026-12-24 13:58:12 INFO  JobSubmitter:298 - Submitting tokens for job: job_1798120660674_0001
+2026-12-24 13:58:12 INFO  JobSubmitter:299 - Executing with tokens: []
+2026-12-24 13:58:13 INFO  Configuration:2854 - resource-types.xml not found
+2026-12-24 13:58:13 INFO  ResourceUtils:476 - Unable to find 'resource-types.xml'.
+2026-12-24 13:58:13 INFO  YarnClientImpl:338 - Submitted application application_1798120660674_0001
+2026-12-24 13:58:13 INFO  Job:1682 - The url to track the job: http://resourcemanager:8088/proxy/application_1798120660674_0001/
+2026-12-24 13:58:13 INFO  Job:1727 - Running job: job_1798120660674_0001
+2026-12-24 13:58:21 INFO  Job:1748 - Job job_1798120660674_0001 running in uber mode : false
+2026-12-24 13:58:21 INFO  Job:1755 -  map 0% reduce 0%
+2026-12-24 13:58:27 INFO  Job:1755 -  map 50% reduce 0%
+2026-12-24 13:58:28 INFO  Job:1755 -  map 100% reduce 0%
+2026-12-24 13:58:33 INFO  Job:1755 -  map 100% reduce 100%
+2026-12-24 13:58:33 INFO  Job:1766 - Job job_1798120660674_0001 completed successfully
+2026-12-24 13:58:33 INFO  Job:1773 - Counters: 55
+	File System Counters
+		FILE: Number of bytes read=1231724
+		FILE: Number of bytes written=3303348
+		FILE: Number of read operations=0
+		FILE: Number of large read operations=0
+		FILE: Number of write operations=0
+		HDFS: Number of bytes read=776775
+		HDFS: Number of bytes written=82195
+		HDFS: Number of read operations=11
+		HDFS: Number of large read operations=0
+		HDFS: Number of write operations=2
+		HDFS: Number of bytes read erasure-coded=0
+	Job Counters 
+		Killed map tasks=1
+		Launched map tasks=2
+		Launched reduce tasks=1
+		Rack-local map tasks=2
+		Total time spent by all maps in occupied slots (ms)=5692
+		Total time spent by all reduces in occupied slots (ms)=2671
+		Total time spent by all map tasks (ms)=5692
+		Total time spent by all reduce tasks (ms)=2671
+		Total vcore-milliseconds taken by all map tasks=5692
+		Total vcore-milliseconds taken by all reduce tasks=2671
+		Total megabyte-milliseconds taken by all map tasks=5828608
+		Total megabyte-milliseconds taken by all reduce tasks=2735104
+	Map-Reduce Framework
+		Map input records=14917
+		Map output records=130357
+		Map output bytes=971004
+		Map output materialized bytes=1231730
+		Input split bytes=200
+		Combine input records=0
+		Combine output records=0
+		Reduce input groups=7603
+		Reduce shuffle bytes=1231730
+		Reduce input records=130357
+		Reduce output records=7603
+		Spilled Records=260714
+		Shuffled Maps =2
+		Failed Shuffles=0
+		Merged Map outputs=2
+		GC time elapsed (ms)=124
+		CPU time spent (ms)=3700
+		Physical memory (bytes) snapshot=781492224
+		Virtual memory (bytes) snapshot=7994032128
+		Total committed heap usage (bytes)=802684928
+		Peak Map Physical memory (bytes)=308903936
+		Peak Map Virtual memory (bytes)=2662830080
+		Peak Reduce Physical memory (bytes)=213016576
+		Peak Reduce Virtual memory (bytes)=2669699072
+	Shuffle Errors
+		BAD_ID=0
+		CONNECTION=0
+		IO_ERROR=0
+		WRONG_LENGTH=0
+		WRONG_MAP=0
+		WRONG_REDUCE=0
+	File Input Format Counters 
+		Bytes Read=776575
+	File Output Format Counters 
+		Bytes Written=82195
+2026-12-24 13:58:33 INFO  StreamJob:1029 - Output directory: /user/student/out_wc

@@ -1,0 +1,2 @@
+Found 1 items
+-rw-r--r--   3 hadoop supergroup     772479 2026-12-24 13:57 /user/student/input/book.txt

@@ -1,0 +1,15 @@
+message 8388608 bytes, 100 rounds, times in ms per round
+communication only          5.733
+computation only            5.638
+overlapped, Waitall only    11.152  hidden 0.219 (4% of communication)
+overlapped, with Testall    10.321  hidden 1.050 (18% of communication)
+message 8388608 bytes, 100 rounds, times in ms per round
+communication only          5.143
+computation only            5.585
+overlapped, Waitall only    12.030  hidden -1.302 (-25% of communication)
+overlapped, with Testall    11.325  hidden -0.597 (-12% of communication)
+message 8388608 bytes, 100 rounds, times in ms per round
+communication only          5.123
+computation only            5.586
+overlapped, Waitall only    10.985  hidden -0.277 (-5% of communication)
+overlapped, with Testall    10.180  hidden 0.528 (10% of communication)

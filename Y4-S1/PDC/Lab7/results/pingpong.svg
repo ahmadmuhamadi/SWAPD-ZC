@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" font-family="sans-serif" font-size="13">
+<rect width="720" height="440" fill="white"/>
+<rect x="80" y="40" width="184.9497470174211" height="340" fill="#e8f0ff"/>
+<rect x="264.9497470174211" y="40" width="425.0502529825789" height="340" fill="#fff0e0"/>
+<text x="172.47487350871054" y="60" text-anchor="middle">latency-dominated</text>
+<text x="477.4748735087105" y="60" text-anchor="middle">bandwidth-dominated</text>
+<line x1="80" y1="380.0" x2="690" y2="380.0" stroke="#ccc"/>
+<text x="72" y="384.0" text-anchor="end">1</text>
+<line x1="80" y1="295.0" x2="690" y2="295.0" stroke="#ccc"/>
+<text x="72" y="299.0" text-anchor="end">10</text>
+<line x1="80" y1="210.0" x2="690" y2="210.0" stroke="#ccc"/>
+<text x="72" y="214.0" text-anchor="end">100</text>
+<line x1="80" y1="125.0" x2="690" y2="125.0" stroke="#ccc"/>
+<text x="72" y="129.0" text-anchor="end">1000</text>
+<line x1="80" y1="40.0" x2="690" y2="40.0" stroke="#ccc"/>
+<text x="72" y="44.0" text-anchor="end">10000</text>
+<polyline points="80.0,378.90883590006035 308.75,295.70813437270436 537.5000000000001,198.15310252260238 690.0,93.63685048242922" fill="none" stroke="#1f4fbf" stroke-width="2"/>
+<circle cx="80.0" cy="378.90883590006035" r="4" fill="#1f4fbf"/>
+<text x="80.0" y="398" text-anchor="middle">128 B</text>
+<text x="74.0" y="370.90883590006035" text-anchor="end">1.03</text>
+<circle cx="308.75" cy="295.70813437270436" r="4" fill="#1f4fbf"/>
+<text x="308.75" y="398" text-anchor="middle">8192 B</text>
+<text x="302.75" y="287.70813437270436" text-anchor="end">9.81</text>
+<circle cx="537.5000000000001" cy="198.15310252260238" r="4" fill="#1f4fbf"/>
+<text x="537.5000000000001" y="398" text-anchor="middle">524288 B</text>
+<text x="531.5000000000001" y="190.15310252260238" text-anchor="end">137.84</text>
+<circle cx="690.0" cy="93.63685048242922" r="4" fill="#1f4fbf"/>
+<text x="690.0" y="398" text-anchor="middle">8388608 B</text>
+<text x="684.0" y="85.63685048242922" text-anchor="end">2338.72</text>
+<text x="385.0" y="425" text-anchor="middle">message size (log scale)</text>
+<text x="18" y="220.0" text-anchor="middle" transform="rotate(-90 18 220.0)">round-trip time, us (log scale)</text>
+</svg>

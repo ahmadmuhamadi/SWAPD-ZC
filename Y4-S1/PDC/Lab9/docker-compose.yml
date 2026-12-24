@@ -1,0 +1,29 @@
+name: pdc-hadoop
+
+x-node: &node
+  image: apache/hadoop:3
+  env_file: hadoop.env
+
+services:
+  namenode:
+    <<: *node
+    hostname: namenode
+    command: ["hdfs", "namenode"]
+    environment:
+      ENSURE_NAMENODE_DIR: /tmp/hadoop-hadoop/dfs/name
+    ports:
+      - "127.0.0.1:9870:9870"
+  datanode:
+    <<: *node
+    command: ["hdfs", "datanode"]
+    deploy:
+      replicas: 3
+  resourcemanager:
+    <<: *node
+    hostname: resourcemanager
+    command: ["yarn", "resourcemanager"]
+    ports:
+      - "127.0.0.1:8088:8088"
+  nodemanager:
+    <<: *node
+    command: ["yarn", "nodemanager"]

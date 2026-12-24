@@ -1,0 +1,6 @@
+--- server killed during the call ---
+RpcError: connection closed, no reply
+--- server alive but slower than the 3 s timeout ---
+RpcError: timeout waiting for reply
+rpc server on port 6000, delay 10 s
+add(2, 3)

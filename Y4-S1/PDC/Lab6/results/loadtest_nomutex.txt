@@ -1,6 +1,6 @@
-clients 50, requests 20000, correct 20000, failed 0, 0.087 s, 229188 req/s
+clients 50, requests 20000, correct 19998, failed 2, 0.086 s, 233249 req/s
 run 1: server survived
-clients 50, requests 20000, correct 20000, failed 0, 0.101 s, 197539 req/s
+clients 50, requests 20000, correct 20000, failed 0, 0.087 s, 229601 req/s
 run 2: server survived
-clients 50, requests 20000, correct 20000, failed 0, 0.086 s, 231793 req/s
+clients 50, requests 20000, correct 20000, failed 0, 0.086 s, 232820 req/s
 run 3: server survived

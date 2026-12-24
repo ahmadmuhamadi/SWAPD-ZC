@@ -1,0 +1,9 @@
+--- client container ---
+add(2, 3) = 5
+add(-10, 4) = -6
+greet = hello world
+--- server container ---
+rpc server on port 6000, delay 0 s
+add(2, 3)
+add(-10, 4)
+greet(world)

@@ -35,13 +35,17 @@ for i in 1 2 3; do
     fi
 done
 
-clang++ -O1 -g -std=c++17 -pthread -fsanitize=thread -DNO_MUTEX kvserver.cpp -o bin/kvserver_tsan
-./bin/kvserver_tsan > /dev/null 2> results/tsan.txt &
-server=$!
-sleep 1
-timeout 120 ./bin/loadtest > /dev/null || true
-kill $server 2>/dev/null || true
-wait $server 2>/dev/null || true
+docker build -q -t pdc-mpi ../Lab7 > /dev/null
+docker run --rm --security-opt seccomp=unconfined -v "$PWD":/lab -w /lab pdc-mpi sh -c '
+    g++ -O1 -g -std=c++17 -pthread -fsanitize=thread -DNO_MUTEX kvserver.cpp -o /tmp/kvserver
+    g++ -O2 -std=c++17 -pthread loadtest.cpp -o /tmp/loadtest
+    /tmp/kvserver > /dev/null 2> /tmp/tsan.txt &
+    server=$!
+    sleep 1
+    timeout 120 /tmp/loadtest > /dev/null
+    kill $server 2>/dev/null
+    wait $server 2>/dev/null
+    cat /tmp/tsan.txt' > results/tsan.txt
 echo "data race reports: $(grep -c 'WARNING: ThreadSanitizer' results/tsan.txt)"
 
 ./bin/chord > results/chord.txt
